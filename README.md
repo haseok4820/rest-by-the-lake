@@ -3,9 +3,18 @@
 모닥불 앞에 앉아도 좋고, 선착장에 누워 별을 봐도 좋아요.  
 해야 할 일은 없어요. **그냥 즐기세요.**
 
-**[Windows 64비트용 게임 다운로드](https://github.com/haseok4820/rest-by-the-lake/releases/download/v1.0.15/Rest-by-the-Lake-1.0.15-Windows-x64.zip)**　·　1.0.15　·　ZIP 약 169 MB　·　[릴리스 안내](https://github.com/haseok4820/rest-by-the-lake/releases/tag/v1.0.15)
+**[Windows 64비트용 게임 다운로드](https://github.com/haseok4820/rest-by-the-lake/releases/download/v1.0.15/Rest-by-the-Lake-1.0.15-Windows-x64.zip)**　·　1.0.15　·　ZIP 약 169 MB　·　[플레이 영상 32초](#사계절-플레이-영상)　·　[릴리스 안내](https://github.com/haseok4820/rest-by-the-lake/releases/tag/v1.0.15)
 
 ![노을 지는 호숫가, 한옥 옆에 피워 둔 모닥불](screenshots/autumn.png)
+
+## 사계절 플레이 영상
+
+봄날의 팔각정에서 눈 내리는 밤의 벽난로까지, 32초 동안 호숫가를 둘러보세요.  
+소리를 켜면 여름 숲의 매미, 지붕을 두드리는 비, 가을밤의 풀벌레와 장작이 타는 소리를 들을 수 있어요.
+
+https://github.com/user-attachments/assets/36c4e8d1-4394-44a8-9314-3ed90362a863
+
+[영상 내려받기 · MP4 · 720p · 약 46 MB](https://github.com/haseok4820/rest-by-the-lake/releases/download/v1.0.15/Rest-by-the-Lake-Gameplay.mp4)
 
 ## 처음 오셨다면
 
@@ -41,3 +50,11 @@ GitHub의 **Assets** 목록에서 직접 받으실 때는 `Rest-by-the-Lake-1.0.
 **E**로 앉거나 일어나고 **H**로 안내를 숨겨 보세요. **P**로 사진을 찍고 **F11**로 전체 화면과 창 모드를 바꿀 수 있어요.
 
 **Esc → 저장하고 종료**로 마치면 다시 켰을 때 쉬던 자리로 돌아옵니다. 설정과 사진은 실행 파일 옆 `휴식 기록` 폴더에 남습니다.
+
+## 저작권과 이용 조건
+
+**Copyright © miniuser**
+
+누구나 자유롭게 열람하고 다운로드하여 비상업적 목적으로 무료로 이용할 수 있습니다. 판매하거나 유료 서비스의 일부로 제공하는 등 상업적 이용은 금지합니다.
+
+외부 자료에는 각각의 라이선스가 적용됩니다. [이용 조건 전문](LICENSE.md)
