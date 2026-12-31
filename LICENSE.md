@@ -10,7 +10,7 @@
 
 [Godot 엔진](https://godotengine.org/license/)과 [Poly Haven의 CC0 재질](https://polyhaven.com/license)을 비롯한 외부 구성 요소에는 각각의 라이선스와 이용 조건이 적용됩니다. 위의 상업적 이용 제한은 해당 라이선스가 별도로 허용하는 이용을 제한하지 않습니다.
 
-엔진과 외부 구성 요소의 고지 및 출처는 [게임 다운로드 파일](https://github.com/haseok4820/rest-by-the-lake/releases/download/v1.0.16/Rest-by-the-Lake-1.0.16-Windows-x64.zip)에 포함된 `Godot notices.txt`와 `사용 자료.txt`에서 확인할 수 있습니다.
+엔진과 외부 구성 요소의 고지 및 출처는 [게임 다운로드 파일](https://github.com/haseok4820/rest-by-the-lake/releases/download/v1.0.17/Rest-by-the-Lake-1.0.17-Windows-x64.zip)에 포함된 `Third-party notices.txt`, `Godot notices.txt`와 `사용 자료.txt`에서 확인할 수 있습니다.
 
 이 조건은 관련 법령에 따라 허용되는 이용이나 [GitHub 이용약관](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#d-user-generated-content)에 따라 허용되는 저장소 열람 및 포크에 영향을 주지 않습니다.
 
@@ -22,4 +22,4 @@ These terms cover the parts of *Rest by the Lake* (호숫가의 쉼), its introd
 
 Anyone may view, download and use these works free of charge for non-commercial purposes. Commercial use, including sales and use as part of a paid service, is prohibited.
 
-Third-party components retain their own licenses, including the [Godot Engine license](https://godotengine.org/license/) and [Poly Haven’s CC0 terms](https://polyhaven.com/license). See `Godot notices.txt` and `사용 자료.txt` in the Windows ZIP for credits. These terms do not limit uses permitted by law or the rights to view and fork this repository under [GitHub’s Terms of Service](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#d-user-generated-content).
+Third-party components retain their own licenses, including the [Godot Engine license](https://godotengine.org/license/) and [Poly Haven’s CC0 terms](https://polyhaven.com/license). See `Third-party notices.txt`, `Godot notices.txt` and `사용 자료.txt` in the [Windows ZIP](https://github.com/haseok4820/rest-by-the-lake/releases/download/v1.0.17/Rest-by-the-Lake-1.0.17-Windows-x64.zip) for credits. These terms do not limit uses permitted by law or the rights to view and fork this repository under [GitHub’s Terms of Service](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#d-user-generated-content).
