@@ -1,9 +1,15 @@
-# 호숫가의 쉼
+# 호숫가의 쉼 · Rest by the Lake
+
+[English guide](#english) · [공식 블로그 / Blog](https://blog.naver.com/miniuser_) · [이용 조건 / Terms](LICENSE.md)
 
 모닥불 앞에 앉아도 좋고, 선착장에 누워 별을 봐도 좋아요.  
 해야 할 일은 없어요. **그냥 즐기세요.**
 
-**[Windows 64비트용 게임 다운로드](https://github.com/haseok4820/rest-by-the-lake/releases/download/v1.0.15/Rest-by-the-Lake-1.0.15-Windows-x64.zip)**　·　1.0.15　·　ZIP 약 169 MB　·　[플레이 영상 32초](#사계절-플레이-영상)　·　[릴리스 안내](https://github.com/haseok4820/rest-by-the-lake/releases/tag/v1.0.15)
+Pull up a chair by the fire or lie back on the dock and watch the stars.  
+There’s nothing you have to do here. **Just enjoy the lake.**
+
+**[게임 다운로드 / Download for Windows (64-bit)](https://github.com/haseok4820/rest-by-the-lake/releases/download/v1.0.16/Rest-by-the-Lake-1.0.16-Windows-x64.zip)** · 1.0.16 · ZIP · 169 MB  
+게임 메뉴는 한국어입니다. · The game menus are in Korean. · [Release notes](https://github.com/haseok4820/rest-by-the-lake/releases/tag/v1.0.16)
 
 ![노을 지는 호숫가, 한옥 옆에 피워 둔 모닥불](screenshots/autumn.png)
 
@@ -12,14 +18,16 @@
 봄날의 팔각정에서 눈 내리는 밤의 벽난로까지, 32초 동안 호숫가를 둘러보세요.  
 소리를 켜면 여름 숲의 매미, 지붕을 두드리는 비, 가을밤의 풀벌레와 장작이 타는 소리를 들을 수 있어요.
 
-https://github.com/user-attachments/assets/36c4e8d1-4394-44a8-9314-3ed90362a863
+Take a 32-second stroll through the seasons. Turn on the sound for summer cicadas, rain on the roof and a crackling winter fire.
 
-[영상 내려받기 · MP4 · 720p · 약 46 MB](https://github.com/haseok4820/rest-by-the-lake/releases/download/v1.0.15/Rest-by-the-Lake-Gameplay.mp4)
+https://github.com/user-attachments/assets/eadf47f1-a4bd-40da-8682-30b2e7109087
+
+[영상 내려받기 / Download video · MP4 · 720p · 약 46 MB](https://github.com/haseok4820/rest-by-the-lake/releases/download/v1.0.16/Rest-by-the-Lake-Gameplay.mp4)
 
 ## 처음 오셨다면
 
-받은 ZIP을 쓰기 가능한 폴더에 **모두 압축 해제**하고 `호숫가의 쉼 1.0.15.exe`를 실행하세요. 설치할 필요가 없습니다.  
-GitHub의 **Assets** 목록에서 직접 받으실 때는 `Rest-by-the-Lake-1.0.15-Windows-x64.zip`을 고르세요. `Source code`에는 게임 실행 파일이 없습니다.
+받은 ZIP을 쓰기 가능한 폴더에 **모두 압축 해제**하고 `호숫가의 쉼 1.0.16.exe`를 실행하세요. 설치할 필요가 없습니다.  
+GitHub의 **Assets** 목록에서 직접 받으실 때는 `Rest-by-the-Lake-1.0.16-Windows-x64.zip`을 고르세요. `Source code`에는 게임 실행 파일이 없습니다.
 
 | 이럴 때 | 눌러 보세요 |
 | --- | --- |
@@ -51,10 +59,43 @@ GitHub의 **Assets** 목록에서 직접 받으실 때는 `Rest-by-the-Lake-1.0.
 
 **Esc → 저장하고 종료**로 마치면 다시 켰을 때 쉬던 자리로 돌아옵니다. 설정과 사진은 실행 파일 옆 `휴식 기록` 폴더에 남습니다.
 
-## 저작권과 이용 조건
+## English
+
+[Download the game for Windows (64-bit)](https://github.com/haseok4820/rest-by-the-lake/releases/download/v1.0.16/Rest-by-the-Lake-1.0.16-Windows-x64.zip) · [Watch the gameplay video](#사계절-플레이-영상)
+
+Extract the ZIP to a folder you can write to and run **`호숫가의 쉼 1.0.16.exe`**. If you download from GitHub Releases, choose **`Rest-by-the-Lake-1.0.16-Windows-x64.zip`** under Assets. The automatic *Source code* downloads do not contain the game.
+
+### Pick a place to rest
+
+| Key | Where it takes you |
+| --- | --- |
+| **1** | Watch the sun set by the campfire. |
+| **2** | Sit on the dock. Press **L** to lie back and watch the stars. |
+| **3** | Listen to rain pattering on the porch roof or watch the snow fall. |
+| **4** | Take a seat by the fireplace. Press **O** to open the window. |
+| **5** | Lean against the big tree in the meadow. Press **L** to lie down. |
+| **6** | Look out over the lake from a wooden shelter or a Korean pavilion. |
+
+Hold **Shift** while pressing a number to keep your current time and weather. Use the **mouse** to look around, **WASD** to walk, **Shift** to walk faster, **Space** to jump and **E** to sit or stand. **H** hides the interface, **P** saves a photo and **F11** toggles full screen.
+
+### Finding your way around the Korean menus
+
+Press **Esc** to open settings. Your first visit follows the time and season on your PC.
+
+- **풍경 · Scenery** — Choose a log cabin or a *hanok*, a traditional Korean house. Follow the seasons or stay in one moment, from spring blossoms to a frozen winter lake.
+- **소리 · Sound** — Adjust rain, wind, insects and other sounds individually. Try audio-only mode or set a sleep timer.
+- **조명 · Lights** — Switch the trail lights on the map, one at a time or all together.
+- **화면 · Display** — Change graphics quality or choose a monitor if you have more than one.
+- **조작법 · Controls** — Check key bindings and find the official blog.
+
+Choose **저장하고 종료** to save and quit. To carry your settings and photos over to a new version, close the game and copy the **휴식 기록** folder beside the new executable.
+
+## 저작권과 이용 조건 · Copyright and use
 
 **Copyright © miniuser**
 
 누구나 자유롭게 열람하고 다운로드하여 비상업적 목적으로 무료로 이용할 수 있습니다. 판매하거나 유료 서비스의 일부로 제공하는 등 상업적 이용은 금지합니다.
 
 외부 자료에는 각각의 라이선스가 적용됩니다. [이용 조건 전문](LICENSE.md)
+
+Free for non-commercial use only. Commercial use, including sales and use as part of a paid service, is prohibited. Third-party materials retain their own licenses. [Full terms](LICENSE.md) · [miniuser’s blog](https://blog.naver.com/miniuser_)
